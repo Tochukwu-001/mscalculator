@@ -1,0 +1,99 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+/* Center the calculator */
+body {
+  background: #ccdbf1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+/* Calculator container */
+.calculator {
+  background-color: #3f3737;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+/* Display */
+.display input {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 10px;
+  text-align: right;
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding: 15px 20px;
+  background-color: #e9eef6;
+  color: #333;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  gap: 10px;
+  margin-top: 15px;
+}
+/* General Button Style */
+.btn {
+  height: 70px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+/* Hover & Active Effects */
+.btn:hover {
+  background-color: #32344d;
+}
+.btn:active {
+  transform: scale(0.95);
+}
+/* Special buttons */
+.clear {
+  background: rgba(255, 75, 75, 0.6);
+}
+.clear:hover {
+  background: rgba(255, 75, 75, 0.8);
+}
+.delete {
+  background: rgba(255, 165, 0, 0.6);
+}
+.delete:hover {
+  background: rgba(255, 165, 0, 0.8);
+}
+.equal {
+  background: rgba(0, 200, 120, 0.6);
+  grid-row: span 2;
+}
+.equal:hover {
+  background: rgba(0, 200, 120, 0.8);
+}
+.zero {
+  grid-column: span 2;
+}
+/* Responsive tweaks */
+@media (max-width: 400px) {
+  .calculator {
+    width: 90%;
+  }
+  .display input {
+    font-size: 1.6rem;
+  }
+  .btn {
+    font-size: 1rem;
+    padding: 16px;
+  }
+} 
